@@ -1,0 +1,69 @@
+/* TW/TK - tela de entrada e modal de idade */
+:root {
+  color-scheme: dark;
+  --page-bg: #080808;
+  --panel: #141414;
+  --text: #f7f7f7;
+  --muted: #a0a0a0;
+  --accent: #25d366;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { min-height: 100%; margin: 0; }
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(ellipse at 50% 25%, #202020 0, #0b0b0b 45%, #050505 100%);
+  color: var(--text);
+}
+.entry {
+  width: min(100%, 430px);
+  text-align: center;
+}
+.entry__avatar {
+  width: 132px; height: 132px; object-fit: cover;
+  border: 4px solid #fff; border-radius: 50%;
+  box-shadow: 0 10px 35px #0009;
+}
+.entry__name { margin: 22px 0 8px; font-size: clamp(25px, 7vw, 32px); }
+.entry__description { margin: 0 0 28px; color: var(--muted); font-size: 14px; }
+.entry__button {
+  width: 100%; min-height: 54px; border: 0; border-radius: 999px;
+  background: var(--accent); color: #07140b; font-weight: 800;
+  letter-spacing: .4px; cursor: pointer;
+}
+.entry__button:focus-visible, .age-button:focus-visible {
+  outline: 2px solid #fff; outline-offset: 4px;
+}
+.entry__footer { margin-top: 34px; color: #777; font-size: 11px; }
+.age-overlay[hidden], .age-restricted[hidden] { display: none !important; }
+.age-overlay {
+  position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center;
+  padding: 20px; background: #000d; backdrop-filter: blur(12px);
+}
+.age-card {
+  width: min(100%, 420px); padding: 34px 26px 24px; text-align: center;
+  border: 1px solid #ffffff18; border-radius: 20px;
+  background: #111; box-shadow: 0 24px 80px #000b;
+}
+.age-icon {
+  width: 62px; height: 62px; margin: 0 auto 20px; display: grid;
+  place-items: center; border-radius: 50%; color: var(--accent);
+  background: #25d36617; border: 1px solid #25d36644; font-size: 27px;
+}
+.age-card h2 { margin: 0 0 12px; font-size: 19px; letter-spacing: .5px; }
+.age-question { margin: 0 0 25px; color: #c9c9c9; line-height: 1.55; }
+.age-actions { display: grid; gap: 11px; }
+.age-button {
+  width: 100%; min-height: 50px; padding: 13px 16px; border-radius: 10px;
+  border: 1px solid transparent; font-weight: 800; cursor: pointer;
+}
+.age-yes { color: #07140b; background: var(--accent); }
+.age-no, .age-back { color: #eee; background: #202020; border-color: #3a3a3a; }
+.age-restricted { display: grid; gap: 16px; }
+.age-restricted p { margin: 0; color: #ddd; line-height: 1.6; }
+.age-disclaimer { margin: 22px 0 0; color: #777; font-size: 10px; line-height: 1.5; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }

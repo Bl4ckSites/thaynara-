@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Página de acesso de Thaynara Martins.">
+  <title>Thaynara Martins | TW</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="./css/entry.css">
+</head>
+<body>
+  <main class="entry">
+    <img class="entry__avatar" src="/assets/profile.jpg" alt="Foto de perfil de Thaynara Martins" width="132" height="132">
+    <h1 class="entry__name">Thaynara Martins</h1>
+    <p class="entry__description">Acesse a página para continuar.</p>
+    <button class="entry__button" id="openAgeGate" type="button">CLIQUE AQUI PARA ACESSAR</button>
+    <p class="entry__footer">Thaynara Martins © 2026</p>
+  </main>
+
+  <div class="age-overlay" id="ageModal" hidden role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageQuestion">
+    <section class="age-card">
+      <div class="age-icon" aria-hidden="true">✓</div>
+      <h2 id="ageTitle">CONFIRMAÇÃO DE IDADE</h2>
+      <p class="age-question" id="ageQuestion">Você tem 18 anos ou mais?</p>
+      <div class="age-actions" id="ageActions">
+        <button class="age-button age-yes" id="ageYes" type="button">SIM, CONTINUAR</button>
+        <button class="age-button age-no" id="ageNo" type="button">NÃO, VOLTAR</button>
+      </div>
+      <div class="age-restricted" id="ageRestricted" hidden>
+        <p>O acesso não está disponível para menores de 18 anos.</p>
+        <button class="age-button age-back" id="ageBack" type="button">VOLTAR</button>
+      </div>
+      <p class="age-disclaimer">Ao continuar, você declara que possui idade igual ou superior a 18 anos.</p>
+    </section>
+  </div>
+  <script src="./js/age-gate.js" defer></script>
+</body>
+</html>

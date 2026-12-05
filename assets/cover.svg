@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" role="img" aria-label="Capa abstrata escura">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#11151d"/>
+    <stop offset=".52" stop-color="#252b38"/>
+    <stop offset="1" stop-color="#090a0d"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="72%" cy="36%" r="58%">
+    <stop offset="0" stop-color="#7c879d" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#7c879d" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect width="1600" height="620" fill="url(#bg)"/>
+<rect width="1600" height="620" fill="url(#glow)"/>
+<g fill="none" stroke="url(#line)" stroke-width="2">
+  <path d="M-100 520 480 -60M80 700 700 -20M500 700 1120 -20M900 700 1520 -20"/>
+  <circle cx="1190" cy="250" r="250"/>
+  <circle cx="1190" cy="250" r="190"/>
+  <circle cx="1190" cy="250" r="130"/>
+</g>
+<path d="M0 470 C330 380 520 570 850 450 S1300 320 1600 410 V620 H0Z" fill="#050609" opacity=".34"/>
+</svg>
