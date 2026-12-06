@@ -87,8 +87,8 @@ body {
   grid-template-columns: var(--icon-size) minmax(0, 1fr) var(--icon-size);
   align-items: center;
   gap: clamp(8px, 2.4vw, 14px);
-  min-height: clamp(54px, 15.5vw, 74px);
-  padding: clamp(8px, 2vw, 12px) clamp(12px, 3.8vw, 20px);
+  min-height: clamp(64px, 18vw, 86px);
+  padding: clamp(10px, 2.6vw, 16px) clamp(12px, 3.8vw, 20px);
   border: 1px solid #ffffff0d;
   border-radius: 999px;
   background: var(--button-bg);
